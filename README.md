@@ -2,6 +2,12 @@
 
 A full-stack Task and Team Management System built using the MERN stack. The application allows administrators to manage projects, create and assign tasks, and monitor team progress. Team members can view their assigned work and update task statuses.
 
+## Live Demo
+
+- **App:** https://task-management-system-eta-flax.vercel.app
+
+The backend runs on a free plan and sleeps when it is not used, so the first request can take about a minute.
+
 ## Features
 
 ### Authentication and Authorization
@@ -121,7 +127,7 @@ Install the following:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/TaskManagementSystem.git
+git clone https://github.com/iAbhishekGuleria/TaskManagementSystem.git
 cd TaskManagementSystem
 ```
 
@@ -299,7 +305,6 @@ Use the provided `.env.example` files as templates and create your own local `.e
 - Assignment notifications.
 - Dashboard charts.
 - Docker support.
-- Production deployment.
 
 ## Author
 
@@ -307,8 +312,4 @@ Use the provided `.env.example` files as templates and create your own local `.e
 
 Full Stack Developer | MERN Stack
 
-GitHub: https://github.com/YOUR_USERNAME
-
----
-
-**Note:** Replace `YOUR_USERNAME` with your actual GitHub username. Add your live deployment URL and screenshots after deployment.
+GitHub: https://github.com/iAbhishekGuleria
