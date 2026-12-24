@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; font-size: 15px; background: #f7f8fa; color: #1f2933; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #e3e6ea; }
+nav a { color: #616e7c; text-decoration: none; }
+nav a.active { color: #2563eb; font-weight: 600; }
+nav span { margin-left: auto; color: #616e7c; }
+main { max-width: 1000px; margin: 0 auto; padding: 24px 16px; }
+h2, h3, p { margin: 0 0 8px; }
+.box { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 16px; margin-bottom: 16px; background: #fff; border: 1px solid #e3e6ea; border-radius: 8px; }
+.project { display: block; }
+.login { flex-direction: column; align-items: stretch; max-width: 340px; margin: 80px auto; padding: 28px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.cards .box { display: block; margin: 0; }
+.cards h2 { font-size: 28px; }
+.cards p { color: #616e7c; margin: 0; }
+input, select, button { font: inherit; padding: 8px 10px; border: 1px solid #cbd2d9; border-radius: 6px; background: #fff; color: inherit; }
+input[type="checkbox"] { padding: 0; }
+input:focus-visible, select:focus-visible, button:focus-visible { outline: 2px solid #2563eb; outline-offset: 1px; }
+button { cursor: pointer; background: #2563eb; border-color: #2563eb; color: #fff; }
+button:hover { background: #1d4ed8; }
+button:disabled { opacity: 0.5; cursor: default; }
+button[type="button"], td button, .project button + button { background: #fff; border-color: #cbd2d9; color: #1f2933; }
+.project button, td button { margin-right: 8px; }
+label { margin-right: 10px; }
+.error { width: 100%; color: #b91c1c; }
+.table { overflow-x: auto; margin-bottom: 12px; border: 1px solid #e3e6ea; border-radius: 8px; background: #fff; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e3e6ea; }
+th { font-weight: 600; color: #616e7c; }
+tr:last-child td { border-bottom: none; }
+small { color: #616e7c; }
